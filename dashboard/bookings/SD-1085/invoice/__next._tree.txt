@@ -1,0 +1,13 @@
+:HL["/sunset-dahab-preview/_next/static/chunks/0o4d7ets4j_wh.css","style"]
+:HL["/sunset-dahab-preview/_next/static/chunks/3z93jj2l8ty0m.css","style"]
+:HL["/sunset-dahab-preview/_next/static/media/01d6212a423b17a1.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/sunset-dahab-preview/_next/static/media/287c4719623b0d7c-s.p.10yd3ypge-a6n.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/sunset-dahab-preview/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/sunset-dahab-preview/_next/static/media/6f3ab718e3727c1a.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+6:[["children",{"s":"__PAGE__","h":160}]]
+5:[["children",{"s":"invoice","h":96,"c":"$Q6"}]]
+4:[["children",{"s":{"n":"id","t":"d","k":"SD-1085","s":["new"]},"h":96,"c":"$Q5"}]]
+3:[["children",{"s":"bookings","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"dashboard","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(ar)","h":112,"c":"$Q2"}]]
+0:{"b":"VgDflZRzOO4oNeiL_uX71","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
